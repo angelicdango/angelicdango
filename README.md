@@ -20,26 +20,20 @@
 > in case anyone is worried about this __i will never push for a ship roleplay just because i love/yume the character you have equipped.__ i am very aware that the character ≠ the cosplayer/fictkin/fictive. i do not ever want to give someone the impression that i am expecting something from them, i do not expect anything from you other than basic respect and i’m sure you expect the same from me! 
 
 
-𐔌   ✦   ︵ .  ︵︵ **yumeships *!!***
+𐔌   ✦   ︵ .  ︵︵ **yumeships *!!*** (all mirrorsharing)
 
 
- **elliot builder** (waapp/forsaken) 
-> mirrorsharing !! (approach if you’re sharing/selective!)
+ **elliot builder** 
+> (waapp/forsaken) 
 
- **wanderer** (genshin impact)
-> heavily selective/softsharing !! (doubles can approach, but please don’t talk about your yume with me unless i ask!)
+ **wanderer**
+> (genshin impact)
 
- **robin** (honkai star rail) 
-> selective sharing !!
+ **protag** 
+> (elevator hitch)
 
- **protag** (elevator hitch)
-> ok sharing !!
-
- **casper** (a date with death)
-> hypersharing !!
-
- **sebastian** (stardew valley)
-> hypersharing !!
+ **tobias erin rogers/ticci toby** 
+> (creepypasta)
 
 — plus several f/os hidden for personal comfort . . . 
 
@@ -86,7 +80,7 @@ detroit:become human ── played it, might forget details
 
 honkai star rail ── man i only know the characters atp 
 
-(ex-fandom) dandy's world ── i quit the game. familiar with the characters and still interacts with fan content
+dandy's world ── 2 years
 
 (ex-fandom) pressure ── i do not play the game anymore. please be updated and informed of the whole situation before forming your own opinion about the ex/developers. i am attached to one character here and have him as a pt skin but other activities i have related to the character i will keep to myself since i treat him as an oc.
 
@@ -118,7 +112,7 @@ wicked ── didn't watch the original broadway but i enjoy the songs in the mo
 epic the musical + hamilton ── watched the entire musical
 
 
-> iv. minecraft
+> iii. minecraft
 
 sfawtde/dawtde ── a masterpiece!
 
@@ -127,6 +121,9 @@ tsftl ── also a masterpiece!
 verity ── yeah ykw what it's inevitable TT
 
 statesmp ── watched the whole video, knows very little of the players outside it
+
+> iv. misc
+creepypasta ——— i tried to laro then learned too much and stopped larping
 
 
 
